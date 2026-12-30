@@ -32,3 +32,9 @@ varias redundancias y muletillas de las cuales estoy orgulloso.
 Tengo proyectos privados en preparación: un bot de Telegram escrito en Python
 y una agenda clínica en migración de JavaScript a Python con FastAPI. Los
 publicaré cuando estén terminados y probados.
+
+## Contacto
+
+### Correo personal
+
+gabriellabradord@gmail.com
