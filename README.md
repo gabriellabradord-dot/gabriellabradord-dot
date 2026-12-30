@@ -12,9 +12,13 @@ Muestra mi capacidad para operar servicios reales y resolver problemas tras un
 desastre. El postmortem de la caída y el proceso de recuperación están
 documentados en el repositorio.
 
+Se recomienda visitar la página [interactiva](https://gabriellabradord-dot.github.io/homelab-servidor/).
+Allí encontrará información visual a modo de breve presentación.
+
 Se usó la IA para algunos diagramas y para explicar algunos conceptos
-abstractos, pero la IA no tocó la documentación ni tampoco decidió qué hacer
-y cómo; todo eso fue decidido, escrito y ejecutado por mi persona.
+abstractos, también para la página interactiva, pero la IA no tocó la
+documentación ni tampoco decidió qué hacer y cómo; todo eso fue decidido,
+escrito y ejecutado por mi persona.
 
 ### [arquitectura-cifrado-portatil](https://github.com/gabriellabradord-dot/arquitectura-cifrado-portatil) (en proceso)
 
